@@ -1,6 +1,6 @@
 # Juan Manuel Baquero
 
-Senior Software Engineer based in Spain, with nearly 15 years building web products: casino games, a streaming platform and, most recently, brand protection at Red Sift, a cybersecurity company, where I grew into a Product Engineer role.
+Software Engineer based in Spain, with nearly 15 years building web products: casino games, a streaming platform and, most recently, brand protection at Red Sift, a cybersecurity company, where I grew into a Product Engineer role.
 
 TypeScript and React across the stack, Node.js and Go on the back-end, and AI engineering: MCP servers, RAG with hybrid search and evals. I build AI-native, with spec-driven development and coding agents.
 
